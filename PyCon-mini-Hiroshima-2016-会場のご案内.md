@@ -1,6 +1,6 @@
 ## 会場
 
-広島市立大学サテライトキャンパス
+[広島市立大学サテライトキャンパス](http://www.hiroshima-cu.ac.jp/service/content0020.html)
 
 ## 参加者へのご案内
 
