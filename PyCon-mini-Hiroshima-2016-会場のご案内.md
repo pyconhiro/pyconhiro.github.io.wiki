@@ -1,12 +1,6 @@
-# PyCon mini Hiroshima 2016
+## 会場
 
-主に広島市立大学サテライトキャンパスのご利用についてお知らせします。
-
-## リンク
-
-* [概要](http://hiroshima.pycon.jp/)
-* [プログラムと参加申し込み](http://pyconjp.connpass.com/event/39164/)
-* [懇親会の参加申し込み](http://connpass.com/event/39646/)
+広島市立大学サテライトキャンパス
 
 ## 参加者へのご案内
 
@@ -32,3 +26,9 @@
 * 会場の正面にはスクリーンが左右に2面あります
 * PCのヘッドフォン端子から会場スピーカーに音声出力できます
 * 手持ちマイク、ピンマイク、レーザーポインターの用意があります
+
+## リンク
+
+* [概要](http://hiroshima.pycon.jp/)
+* [プログラムと参加申し込み](http://pyconjp.connpass.com/event/39164/)
+* [懇親会の参加申し込み](http://connpass.com/event/39646/)
