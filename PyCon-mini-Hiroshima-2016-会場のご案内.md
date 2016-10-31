@@ -38,7 +38,7 @@
 ### 資料の提供
 
 * 発表者は[SlideShare](http://www.slideshare.net/) などにスライドをアップロードしていただけるとありがたいです
-* 公開された資料は[connpassのイベント資料一覧](http://pyconjp.connpass.com/event/39164/presentation/)に追加できます
+* 公開済み資料は[connpassのイベント資料一覧](http://pyconjp.connpass.com/event/39164/presentation/)に追加してください
 * テキスト情報としてアクセス可能な資料について、参加者から要望があった場合はお知らせしますのでご協力ください
 * PyCon mini Hiroshima 実行委員会では講演内容に関する印刷物の作成・配布は行いません
 * 参加者への配布物を持ち込みたい場合は事前にご相談ください
