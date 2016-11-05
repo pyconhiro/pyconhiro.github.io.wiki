@@ -9,7 +9,7 @@
 * 受付開始は9時30分です
 * 受付および会場：セミナールーム1（エレベーター出口正面からお入りください）
 * お手洗いは同じフロアにあります
-* [近隣の食事場所(Googleマップ) http://bit.ly/PyConMiniHiroshima_map](http://bit.ly/PyConMiniHiroshima_map)
+* [近隣の食事場所 (Googleマップ) bit.ly/PyConMiniHiroshima_map](http://bit.ly/PyConMiniHiroshima_map)
 
 ### 持参PCなどのご利用
 
