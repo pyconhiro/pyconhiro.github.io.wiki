@@ -48,6 +48,10 @@
 * PyCon mini Hiroshima 実行委員会では講演内容に関する印刷物の作成・配布は行いません
 * 参加者への配布物を持ち込みたい場合は事前にご相談ください
 
+## Twitter
+
+Twitter ハッシュタグは #pyconhiro #iotlt広島 をご利用ください。
+
 ## お問い合わせ
 
 [お問い合わせフォーム](http://pyconjp.connpass.com/event/39164/inquiry/)
