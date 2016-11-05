@@ -58,3 +58,4 @@
 * [プログラムと参加申し込み](http://pyconjp.connpass.com/event/39164/)
 * [広島版IoT縛りの勉強会! IoTLT広島 Vol.4@PyCon mini Hiroshima](http://iotlt.connpass.com/event/39447/)
 * [懇親会の参加申し込み](http://connpass.com/event/39646/)
+* [Facebookイベント](https://www.facebook.com/events/166642367120365/)
