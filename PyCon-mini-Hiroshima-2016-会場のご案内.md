@@ -1,3 +1,5 @@
+このページの短縮URL [bit.ly/PyConHiroInfo2016](http://bit.ly/PyConHiroInfo2016)
+
 ## 会場
 
 [広島市立大学サテライトキャンパス](http://www.hiroshima-cu.ac.jp/service/content0020.html)
